@@ -1,0 +1,144 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+:root {
+  --bg: #f5f1ea;
+  --paper: #fbf8f4;
+  --panel: rgba(255, 255, 255, 0.7);
+  --panel-strong: rgba(255, 255, 255, 0.9);
+  --ink: #1b1a17;
+  --muted: #5d5b57;
+  --stone: #d7c8b8;
+  --clay: #b37d5a;
+  --sage: #526b5d;
+  --olive: #9da98a;
+  --line: rgba(27, 26, 23, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #f6f0e8 0%, #f3efe9 100%);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* ===== WHATSAPP BLINK ANIMATIONS ===== */
+@keyframes ping-slow {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.25);
+    opacity: 0.35;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+@keyframes ping-slower {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.45);
+    opacity: 0.2;
+  }
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+.animate-ping-slow {
+  animation: ping-slow 1.8s ease-in-out infinite;
+}
+
+.animate-ping-slower {
+  animation: ping-slower 2.2s ease-in-out infinite;
+}
+
+/* ===== SPIN ANIMATIONS ===== */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin-slow-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 18s linear infinite;
+}
+
+.animate-spin-slow-reverse {
+  animation: spin-slow-reverse 22s linear infinite;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #efe7df;
+}
+::-webkit-scrollbar-thumb {
+  background: #b79b7f;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9d8876;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.52);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(27, 26, 23, 0.06);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #3d342d, #7b6d5d, #5d7a6d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glow {
+  box-shadow: 0 24px 70px rgba(88, 77, 68, 0.12);
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Your Name",
+  "title": "Your Professional Title",
+  "profileImage": "https://via.placeholder.com/400",
+  "about": "I am a passionate developer building amazing digital experiences.",
+  "skills": ["React", "Node.js", "Python"],
+  "projects": [
+    {
+      "name": "Project 1",
+      "description": "Description of your project",
+      "link": "https://example.com"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "company": "Tech Company",
+      "year": "2024"
+    }
+  ],
+  "education": {
+    "degree": "BS Computer Science",
+    "institution": "University Name",
+    "year": "2024"
+  },
+  "certifications": ["Certification 1"],
+  "achievements": ["Achievement 1"],
+  "socialLinks": {
+    "github": "https://github.com/yourusername",
+    "linkedin": "https://linkedin.com/in/yourusername",
+    "twitter": "https://twitter.com/yourusername"
+  },
+  "resume": "https://example.com/resume.pdf"
+}
